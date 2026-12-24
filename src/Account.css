@@ -1,0 +1,26 @@
+.btn-account {
+  margin-top: 0;
+}
+
+.code-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.code {
+  font-size: 1.6rem;
+  letter-spacing: 0.15em;
+}
+
+.status.error {
+  color: #ff9a9a;
+}
+
+.name-static {
+  font-size: 1.8rem;
+  font-weight: 700;
+}

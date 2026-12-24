@@ -1,0 +1,19 @@
+html,
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+img,
+svg,
+canvas {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+input,
+textarea,
+.status {
+  -webkit-user-select: text;
+  user-select: text;
+}

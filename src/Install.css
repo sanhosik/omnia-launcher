@@ -1,0 +1,41 @@
+.badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.badge.ok {
+  background: rgba(80, 200, 120, 0.2);
+  color: #9be8b6;
+}
+
+.btn-small.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-small.primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.build-progress {
+  flex: 0 0 100%;
+}
+
+.detail-install {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+  min-width: 12rem;
+  margin-left: auto;
+}
+
+.detail-install .bar {
+  width: 100%;
+}

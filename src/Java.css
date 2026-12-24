@@ -1,0 +1,6 @@
+.log-tail {
+  margin: 0.6rem 0 0;
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

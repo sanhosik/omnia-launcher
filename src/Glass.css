@@ -1,0 +1,95 @@
+:root[data-glass="on"][data-theme="violet"] {
+  --panel: rgba(255, 255, 255, 0.08);
+  --panel-2: rgba(255, 255, 255, 0.1);
+  --border: rgba(255, 255, 255, 0.22);
+  --muted: #d3c9f5;
+}
+
+:root[data-glass="on"][data-theme="dark"] {
+  --panel: rgba(255, 255, 255, 0.05);
+  --panel-2: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.16);
+  --muted: #bfb2e0;
+}
+
+:root[data-glass="on"][data-theme="light"] {
+  --panel: rgba(255, 255, 255, 0.35);
+  --panel-2: rgba(255, 255, 255, 0.45);
+  --border: rgba(255, 255, 255, 0.7);
+  --muted: #5e5380;
+}
+
+:root[data-glass="on"] .app {
+  background:
+    linear-gradient(var(--overlay-glass), var(--overlay-glass)),
+    var(--wp) center / cover no-repeat;
+}
+
+:root[data-glass="on"] .sidebar,
+:root[data-glass="on"] .panel,
+:root[data-glass="on"] .launch-bar,
+:root[data-glass="on"] .card,
+:root[data-glass="on"] .setting-row {
+  background:
+    linear-gradient(var(--glass-a), var(--glass-b)),
+    var(--wp-blur) center / cover no-repeat fixed;
+  border-color: var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-border),
+    0 8px 24px var(--glass-shadow);
+}
+
+:root[data-glass="on"] .sidebar {
+  border-right-color: var(--glass-border);
+}
+
+:root[data-glass="on"] .modal {
+  background:
+    linear-gradient(var(--glass-modal), var(--glass-modal)),
+    var(--wp-blur) center / cover no-repeat fixed;
+  border-color: var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-border),
+    0 18px 48px var(--glass-shadow);
+}
+
+:root[data-glass="on"] .modal-backdrop {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: var(--backdrop-glass);
+  animation: backdrop-tint 0.2s ease;
+}
+
+:root[data-glass="on"] .page {
+  animation-name: page-in-glass;
+}
+
+:root[data-glass="on"] .nav-item.active {
+  background: color-mix(in srgb, var(--accent) 75%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+:root[data-glass="on"] .row,
+:root[data-glass="on"] .build-card,
+:root[data-glass="on"] .mod-row,
+:root[data-glass="on"] .mod-item {
+  border-color: var(--glass-border);
+}
+
+@keyframes backdrop-tint {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: var(--backdrop-glass);
+  }
+}
+
+@keyframes page-in-glass {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

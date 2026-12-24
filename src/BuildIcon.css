@@ -1,0 +1,10 @@
+.default-icon {
+  background: linear-gradient(135deg, #3a1d86, #1c0d46);
+}
+
+.default-icon img {
+  width: 62%;
+  height: 62%;
+  object-fit: contain;
+  pointer-events: none;
+}

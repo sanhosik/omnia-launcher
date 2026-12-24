@@ -1,0 +1,101 @@
+.builds {
+  margin-top: 1rem;
+}
+
+.builds-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.builds-head .btn {
+  width: auto;
+  margin-top: 0;
+  padding: 0.7rem 1.5rem;
+}
+
+.build-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.build-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: var(--panel-2);
+}
+
+.build-card.active {
+  border-color: var(--accent);
+}
+
+.build-name {
+  font-weight: 600;
+}
+
+.build-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.build-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-small:disabled,
+.chip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.current-build {
+  display: flex;
+  flex-direction: column;
+  min-width: 9rem;
+  padding: 0 0.4rem;
+}
+
+.current-build span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.head-actions .btn {
+  width: auto;
+  margin-top: 0;
+  padding: 0.7rem 1.5rem;
+}
+
+.build-main {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.detail-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.tabs-row {
+  margin-top: 0.4rem;
+}
