@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { check } from "@tauri-apps/plugin-updater";
 import { relaunch } from "@tauri-apps/plugin-process";
@@ -20,11 +21,15 @@ import SettingsPage from "./SettingsPage";
 import AccountPage from "./AccountPage";
 import SchematicsPage from "./SchematicsPage";
 import SkinAvatar from "./SkinAvatar";
+import OmniaAuthPage from "./OmniaAuthPage";
 
 import { useBuilds } from "./useBuilds";
 import { useVersions } from "./useVersions";
 import { useAccount } from "./useAccount";
 import { applyUi } from "./ui";
+
+import type { OmniaUser } from "./account/omniaApi";
+import { getCurrentUser } from "./account/omniaAuth";
 
 import "./App.css";
 import "./Scroll.css";
@@ -54,6 +59,10 @@ const MAIN_PAGES = PAGES.filter(
 );
 
 function App() {
+  const [omniaUser, setOmniaUser] = useState<OmniaUser | null>(
+    () => getCurrentUser()
+  );
+
   const [page, setPage] = useState("play");
   const [collapsed, setCollapsed] = useState(
     () => localStorage.getItem("omnia.sidebar") === "1"
@@ -125,6 +134,10 @@ function App() {
     const next = Math.max(0, Math.min(1, 1 - scrollTop / 72));
     setLogoOpacity(next);
   };
+
+  if (!omniaUser) {
+    return <OmniaAuthPage onLogin={setOmniaUser} />;
+  }
 
   return (
     <div className={"app" + (collapsed ? " collapsed" : "")}>
