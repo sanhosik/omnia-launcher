@@ -57,3 +57,10 @@ Omnia Launcher — лаунчер для Minecraft: Java Edition. Проект �
 ## Отказ от аффилиации
 
 Omnia Launcher — независимый проект. Он не является официальным продуктом Mojang Studios или Microsoft и не связан с ними.
+
+## Скриншоты
+<img width="1920" height="1080" alt="Снимок экрана (44)" src="https://github.com/user-attachments/assets/d6babf75-2fbf-4d7c-bdef-a3e054c267a0" />
+<img width="1920" height="1080" alt="Снимок экрана (43)" src="https://github.com/user-attachments/assets/caeac419-dedb-4621-bd29-893117a3738a" />
+<img width="1920" height="1080" alt="Снимок экрана (42)" src="https://github.com/user-attachments/assets/f47e2bfe-64d8-48ec-811e-f30d72525b56" />
+<img width="1920" height="1080" alt="Снимок экрана (41)" src="https://github.com/user-attachments/assets/a83c7be6-1f0f-45d4-bd5d-c0f6afda59e7" />
+<img width="1920" height="1080" alt="Снимок экрана (45)" src="https://github.com/user-attachments/assets/1270088a-ef62-45da-8798-f9faf81f8919" />
